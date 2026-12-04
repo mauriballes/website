@@ -3,6 +3,9 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "engines": {
+    "node": ">=26.14.0"
+  },
   "scripts": {
     "dev": "vite",
     "build": "node scripts/clean-dist.mjs && vite build && node scripts/create-es-route.mjs",
