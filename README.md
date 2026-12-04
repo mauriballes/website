@@ -16,6 +16,8 @@ The site is bilingual:
 
 ## Getting Started
 
+Requires Node.js 26.14.0 (pinned in `.node-version`, which Cloudflare Pages reads, and `.tool-versions`).
+
 Install dependencies:
 
 ```bash
