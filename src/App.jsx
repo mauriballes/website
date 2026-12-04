@@ -166,7 +166,7 @@ const content = {
   es: {
     htmlLang: 'es',
     skip: 'Saltar al contenido',
-    navLabel: 'Navegacion principal',
+    navLabel: 'Navegación principal',
     brandLabel: 'Ir al inicio',
     logoAlt: 'Logo de mauriballes',
     nav: {
@@ -183,10 +183,10 @@ const content = {
     hero: {
       eyebrow: '~/santa-cruz-bolivia',
       title: 'Mauricio Ballesteros',
-      lead: 'DevOps engineer with web developer skills. Construyo plataformas, automatizo despliegues y convierto ideas tecnicas en sistemas que se pueden operar.',
+      lead: 'Ingeniero DevOps con habilidades de desarrollo web. Construyo plataformas, automatizo despliegues y convierto ideas técnicas en sistemas que se pueden operar.',
       contact: 'Contactar',
-      code: 'Ver Codigo',
-      summaryLabel: 'Resumen tecnico',
+      code: 'Ver Código',
+      summaryLabel: 'Resumen técnico',
       terminal: [
         ['$', 'whoami', 'software-engineer.devops.teacher'],
         ['$', 'location --current', 'Santa Cruz, Bolivia'],
@@ -195,13 +195,13 @@ const content = {
     },
     metrics: [
       { label: 'GitHub repos', value: '45' },
-      { label: 'Gists tecnicos', value: '27' },
+      { label: 'Gists técnicos', value: '27' },
       { label: 'Base', value: 'BO' },
     ],
     about: {
-      kicker: 'Acerca De Mi',
-      title: 'Cafe, infraestructura y web con mentalidad de producto.',
-      body: 'Soy Ingeniero Informatico en Bolivia. Mi foco principal esta en DevOps, pero tambien disfruto el desarrollo web, la docencia y la creacion de contenido tecnico. Me interesa que los equipos puedan entregar software con menos friccion: ambientes claros, pipelines confiables, observabilidad y documentacion que realmente se use.',
+      kicker: 'Acerca de mí',
+      title: 'Café, infraestructura y web con mentalidad de producto.',
+      body: 'Soy Ingeniero Informático en Bolivia. Mi foco principal está en DevOps, pero también disfruto el desarrollo web, la docencia y la creación de contenido técnico. Me interesa que los equipos puedan entregar software con menos fricción: ambientes claros, pipelines confiables, observabilidad y documentación que realmente se use.',
     },
     stack: {
       kicker: 'Stack',
@@ -209,19 +209,19 @@ const content = {
     },
     work: {
       kicker: 'Experiencia',
-      title: 'De codigo a plataformas operables.',
+      title: 'De código a plataformas operables.',
       items: [
         {
           role: 'Senior Platform Engineer I',
           company: 'Playbypoint',
           period: '2025 - Ahora',
-          detail: 'Plataformas, automatizacion, confiabilidad y operacion de sistemas para productos SaaS.',
+          detail: 'Plataformas, automatización, confiabilidad y operación de sistemas para productos SaaS.',
         },
         {
           role: 'Teacher',
           company: 'EDteam',
           period: '2020 - Ahora',
-          detail: 'Contenido tecnico y formacion para personas que quieren construir mejor software.',
+          detail: 'Contenido técnico y formación para personas que quieren construir mejor software.',
         },
         {
           role: 'Senior DevOps Engineer',
@@ -233,50 +233,50 @@ const content = {
           role: 'Team Leader DevOps Platforms',
           company: 'Salamanca Solutions International',
           period: '2021 - 2023',
-          detail: 'Liderazgo tecnico en plataformas DevOps, despliegues y estandarizacion de ambientes.',
+          detail: 'Liderazgo técnico en plataformas DevOps, despliegues y estandarización de ambientes.',
         },
         {
           role: 'Co-Founder & CTO',
           company: 'SOMOS.ai',
           period: '2020',
-          detail: 'Construccion de producto, decisiones de arquitectura y ejecucion tecnica temprana.',
+          detail: 'Construcción de producto, decisiones de arquitectura y ejecución técnica temprana.',
         },
       ],
     },
     projects: {
       kicker: 'Proyectos',
-      title: 'Pequenos laboratorios publicos.',
+      title: 'Pequeños laboratorios públicos.',
       items: [
         {
           name: 'Personal Page',
           href: 'https://mauriballes.com',
           icon: MonitorCog,
-          detail: 'El laboratorio publico donde vive mi identidad tecnica y experimentos web.',
+          detail: 'El laboratorio público donde vive mi identidad técnica y experimentos web.',
         },
         {
           name: 'Bayesianas Expertos',
           href: 'https://bayesianas.mauriballes.com',
           icon: Network,
-          detail: 'Proyecto academico de sistemas expertos con enfoque probabilistico.',
+          detail: 'Proyecto académico de sistemas expertos con enfoque probabilístico.',
         },
         {
           name: 'Binary Tree',
           href: 'https://tree.mauriballes.com',
           icon: Braces,
-          detail: 'Visualizacion de arboles binarios construida con TypeScript.',
+          detail: 'Visualización de árboles binarios construida con TypeScript.',
         },
         {
           name: 'django-up',
           href: 'https://github.com/mauriballes/django-up',
           icon: ServerCog,
-          detail: 'Automatizacion para desplegar proyectos Django usando Gunicorn.',
+          detail: 'Automatización para desplegar proyectos Django usando Gunicorn.',
         },
       ],
     },
     contact: {
       kicker: 'Redes',
-      title: 'Disponible para conversar de plataformas, web y educacion.',
-      body: 'Hecho en Bolivia para el mundo. Si algo de aqui resuena, el mejor punto de entrada es LinkedIn o GitHub.',
+      title: 'Disponible para conversar de plataformas, web y educación.',
+      body: 'Hecho en Bolivia para el mundo. Si algo de aquí resuena, el mejor punto de entrada es LinkedIn o GitHub.',
     },
     links: [
       { label: 'GitHub', href: 'https://github.com/mauriballes', icon: GitBranch },
